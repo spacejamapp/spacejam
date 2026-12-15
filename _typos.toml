@@ -2,3 +2,6 @@
 NOO = "NOO"
 sigfault = "sigfault"
 clen = "clen"
+
+[default.extend-identifiers]
+"15uBrR4MD81j1XbGmn5tz9o77Fg5ND1P5UzYk4nakYa6YyYd" = "15uBrR4MD81j1XbGmn5tz9o77Fg5ND1P5UzYk4nakYa6YyYd"
