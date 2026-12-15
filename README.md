@@ -13,7 +13,7 @@ The universal implementation of [the JAM Protocol][graypaper].
 
 - [SpaceJam Milestone 1][m1]
 
-**Addresses**
+**Addresses for the Prize**
 
 | Chain    | Address                                                                                                                                  |
 | -------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
@@ -25,7 +25,5 @@ The universal implementation of [the JAM Protocol][graypaper].
 [m1]: https://github.com/w3f/jam-milestone-delivery/pull/13
 
 ## LICENSE
-
-> _maybe the last move or the new journey. -- Koh Chang, 30 Nov 2024_
 
 GPL-3.0-only
