@@ -13,19 +13,17 @@ The universal implementation of [the JAM Protocol][graypaper].
 
 - [SpaceJam Milestone 1][m1]
 
-**Addresses**
+**Addresses for the Prize**
 
 | Chain    | Address                                                                                                                                  |
 | -------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| Kusama   | [EJKX1FDA7SbsiP9bwo5iXQYY4bsFFgiTsbsC3vRphXQoKRS](https://kusama.subscan.io/account/EJKX1FDA7SbsiP9bwo5iXQYY4bsFFgiTsbsC3vRphXQoKRS)     |
-| Polkadot | [12j112AQPXh9ZbaDnt32xishF6KH8tRg5zVbxgdptzLSEeoq](https://polkadot.subscan.io/account/12j112AQPXh9ZbaDnt32xishF6KH8tRg5zVbxgdptzLSEeoq) |
+| Kusama   | [HUWNQ99yhmBKeQCaqqwjxKxQDxfUaGRTN6oyS5BgFm57MLv](https://kusama.subscan.io/account/HUWNQ99yhmBKeQCaqqwjxKxQDxfUaGRTN6oyS5BgFm57MLv)     |
+| Polkadot | [15uBrR4MD81j1XbGmn5tz9o77Fg5ND1P5UzYk4nakYa6YyYd](https://polkadot.subscan.io/account/15uBrR4MD81j1XbGmn5tz9o77Fg5ND1P5UzYk4nakYa6YyYd) |
 
 [graypaper]: https://graypaper.com
 [perf]: https://paritytech.github.io/jam-conformance-dashboard/
 [m1]: https://github.com/w3f/jam-milestone-delivery/pull/13
 
 ## LICENSE
-
-> _maybe the last move or the new journey. -- Koh Chang, 30 Nov 2024_
 
 GPL-3.0-only
