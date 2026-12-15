@@ -100,7 +100,7 @@ impl<C: Config> Chain<C> {
         }
 
         // 3. the block is a child of a fork
-        for (_, fork) in self.forks.iter_mut() {
+        for fork in self.forks.values_mut() {
             // 3.1. The block is a child of a fork.
             let best = fork.best()?;
             if best.hash == block.header.parent {

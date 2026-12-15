@@ -90,9 +90,9 @@ pub trait StateStorage: KVStorage {
 
         state.pools = codec::decode(&data[0]).unwrap_or_default();
         if data[1].len() == CORES_COUNT * score::AUTH_QUEUE_SIZE * 32 {
-            for (i, chunk) in data[1].chunks_exact(32).enumerate() {
-                state.authorization[i / score::AUTH_QUEUE_SIZE][i % score::AUTH_QUEUE_SIZE]
-                    .copy_from_slice(chunk);
+            let (hashes, _) = data[1].as_chunks::<32>();
+            for (i, hash) in hashes.iter().enumerate() {
+                state.authorization[i / score::AUTH_QUEUE_SIZE][i % score::AUTH_QUEUE_SIZE] = *hash;
             }
         }
         state.recent_blocks = codec::decode(&data[2]).unwrap_or_default();
