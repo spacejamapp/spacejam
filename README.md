@@ -17,8 +17,8 @@ The universal implementation of [the JAM Protocol][graypaper].
 
 | Chain    | Address                                                                                                                                  |
 | -------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| Kusama   | [EJKX1FDA7SbsiP9bwo5iXQYY4bsFFgiTsbsC3vRphXQoKRS](https://kusama.subscan.io/account/EJKX1FDA7SbsiP9bwo5iXQYY4bsFFgiTsbsC3vRphXQoKRS)     |
-| Polkadot | [12j112AQPXh9ZbaDnt32xishF6KH8tRg5zVbxgdptzLSEeoq](https://polkadot.subscan.io/account/12j112AQPXh9ZbaDnt32xishF6KH8tRg5zVbxgdptzLSEeoq) |
+| Kusama   | [HUWNQ99yhmBKeQCaqqwjxKxQDxfUaGRTN6oyS5BgFm57MLv](https://kusama.subscan.io/account/HUWNQ99yhmBKeQCaqqwjxKxQDxfUaGRTN6oyS5BgFm57MLv)     |
+| Polkadot | [15uBrR4MD81j1XbGmn5tz9o77Fg5ND1P5UzYk4nakYa6YyYd](https://polkadot.subscan.io/account/15uBrR4MD81j1XbGmn5tz9o77Fg5ND1P5UzYk4nakYa6YyYd) |
 
 [graypaper]: https://graypaper.com
 [perf]: https://paritytech.github.io/jam-conformance-dashboard/
